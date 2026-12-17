@@ -1,0 +1,9 @@
+/.lake
+/audit.lean
+__pycache__/
+checkresults.lean
+report/*.pdf
+report/*.aux
+report/*.log
+report/*.out
+.DS_Store

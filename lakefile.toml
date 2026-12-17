@@ -1,0 +1,23 @@
+name = "RawLeans"
+version = "0.1.0"
+# The group library is for the group, not a community package: keep it off
+# Reservoir.
+reservoir = false
+keywords = ["math"]
+defaultTargets = ["RawLeans"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+# The group library: matrix analysis, linear systems, estimation and Riccati
+# theory, and quadratic optimization.
+[[lean_lib]]
+name = "RawLeans"
